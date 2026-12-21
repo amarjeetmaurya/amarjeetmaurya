@@ -1,17 +1,15 @@
-<img src="https://komarev.com/ghpvc/?username=amarjeetmaurya&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+### Hey, I'm Amarjeet
 
-<!-- <br/><br/> -->
-
-<picture>
-  <source media="(max-width: 768px)" srcset="assets/banner-mobile.svg">
-  <source media="(min-width: 769px)" srcset="assets/banner.svg">
-  <img width="100%" src="assets/banner.svg" alt="Amarjeet Maurya">
-</picture>
-
-<!-- <br/><br/> -->
+I turn late-night ideas into fast, working web apps.
 
 <picture>
-  <source media="(max-width: 768px)" srcset="assets/tech-stack-mobile.svg">
-  <source media="(min-width: 769px)" srcset="assets/tech-stack.svg">
-  <img width="100%" src="assets/tech-stack.svg" alt="Tech Stack">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/neofetch-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/neofetch-light.svg" />
+  <img src="assets/neofetch-light.svg" alt="amarjeet@github" />
 </picture>
+
+`TypeScript` · `JavaScript` · `React` · `HTML5` · `CSS3` · `TailwindCSS` · `Material UI`
+
+`Node.js` · `Express.js` · `MongoDB` · `PostgreSQL` · `Redis` · `Postman` · `Nginx`
+
+`Docker` · `Prometheus` · `Grafana` · `AWS` · `GitHub Actions` · `CI/CD` · `Linux`
