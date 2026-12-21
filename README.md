@@ -8,8 +8,8 @@ I turn late-night ideas into fast, working web apps.
   <img src="assets/neofetch-light.svg" alt="amarjeet@github" />
 </picture>
 
-`TypeScript` · `JavaScript` · `React` · `HTML5` · `CSS3` · `TailwindCSS` · `Material UI`
+`TypeScript` · `JavaScript` · `React` · `TailwindCSS` · `Node.js` · `Express.js`
 
-`Node.js` · `Express.js` · `MongoDB` · `PostgreSQL` · `Redis` · `Postman` · `Nginx`
+`MongoDB` · `PostgreSQL` · `Redis` · `Nginx` · `Docker`
 
-`Docker` · `Prometheus` · `Grafana` · `AWS` · `GitHub Actions` · `CI/CD` · `Linux`
+`Prometheus` · `Grafana` · `AWS` · `GitHub Actions` · `Linux`
