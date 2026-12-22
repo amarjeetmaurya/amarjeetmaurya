@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="20" viewBox="0 0 840 20" fill="none">
+  <style>
+    text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      fill: #656d76;
+    }
+  </style>
+  <path d="M 1 18 L 1 1 L 18 1" stroke="#d0d7de" stroke-width="1.2" fill="none"/>
+  <path d="M 839 18 L 839 1 L 822 1" stroke="#d0d7de" stroke-width="1.2" fill="none"/>
+  <line x1="88" y1="1" x2="752" y2="1" stroke="#d0d7de" stroke-width="0.8" stroke-dasharray="2 6"/>
+  <text x="26" y="15">AMARJEET</text>
+  <text x="814" y="15" text-anchor="end">IN</text>
+</svg>

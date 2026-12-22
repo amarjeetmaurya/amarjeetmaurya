@@ -7,6 +7,25 @@
     }
     .muted { fill: #8b949e; }
     .bold { font-weight: 600; }
+    .rot {
+      opacity: 0;
+      animation: statusCycle 12s infinite;
+    }
+    .rot-1 { animation-delay: 0s; }
+    .rot-2 { animation-delay: 3s; }
+    .rot-3 { animation-delay: 6s; }
+    .rot-4 { animation-delay: 9s; }
+    @keyframes statusCycle {
+      0%   { opacity: 0; transform: translateY(3px); }
+      4%   { opacity: 1; transform: translateY(0); }
+      21%  { opacity: 1; transform: translateY(0); }
+      25%  { opacity: 0; transform: translateY(-3px); }
+      100% { opacity: 0; transform: translateY(-3px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .rot { animation: none; opacity: 0; }
+      .rot-1 { opacity: 1; }
+    }
   </style>
   <g transform="translate(6, 12) scale(0.25)">
 <defs>
@@ -57,8 +76,15 @@
 <ellipse cx="299" cy="246" rx="9" ry="15" fill="#171717" transform="rotate(-5 299 246)"/>
 <ellipse cx="297" cy="241" rx="3" ry="4" fill="white"/>
   </g>
-  <text x="156" y="48" xml:space="preserve" class="info bold">amarjeetmaurya@github</text>
-  <text x="156" y="66" xml:space="preserve" class="info muted">---------------</text>
-  <text x="156" y="86" xml:space="preserve" class="info"><tspan class="bold">role</tspan>   Full Stack Dev</text>
-  <text x="156" y="104" xml:space="preserve" class="info"><tspan class="bold">based</tspan>  India</text>
+  <text x="156" y="44" xml:space="preserve" class="info bold">amarjeetmaurya@github</text>
+  <text x="156" y="62" xml:space="preserve" class="info muted">---------------------</text>
+  <text x="156" y="82" xml:space="preserve" class="info bold">role</text>
+  <text x="212" y="82" xml:space="preserve" class="info">Full Stack Dev</text>
+  <text x="156" y="100" xml:space="preserve" class="info bold">based</text>
+  <text x="212" y="100" xml:space="preserve" class="info">India</text>
+  <text x="156" y="118" xml:space="preserve" class="info bold">status</text>
+  <text x="212" y="118" xml:space="preserve" class="info rot rot-1">Building...</text>
+  <text x="212" y="118" xml:space="preserve" class="info rot rot-2">Debugging...</text>
+  <text x="212" y="118" xml:space="preserve" class="info rot rot-3">Shipping...</text>
+  <text x="212" y="118" xml:space="preserve" class="info rot rot-4">Caffeinated</text>
 </svg>
