@@ -13,8 +13,8 @@ I turn late-night ideas into fast, working web apps.
 <br />
 
 <picture>
-  <source media="(max-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.svg" />
-  <source media="(max-width: 768px) and (prefers-color-scheme: light)" srcset="assets/hero-mobile-light.svg" />
+  <source media="(max-width: 768px) and (prefers-color-scheme: dark)" srcset="https://amarjeetmaurya.github.io/profile-stats/hero-mobile-dark.svg" />
+  <source media="(max-width: 768px) and (prefers-color-scheme: light)" srcset="https://amarjeetmaurya.github.io/profile-stats/hero-mobile-light.svg" />
   <source media="(min-width: 769px) and (prefers-color-scheme: dark)" srcset="https://amarjeetmaurya.github.io/profile-stats/hero-dark.svg" />
   <source media="(min-width: 769px) and (prefers-color-scheme: light)" srcset="https://amarjeetmaurya.github.io/profile-stats/hero-light.svg" />
   <img width="100%" src="https://amarjeetmaurya.github.io/profile-stats/hero-light.svg" alt="Amarjeet's profile, current focus, and live GitHub metrics" />
@@ -33,9 +33,14 @@ I turn late-night ideas into fast, working web apps.
 
 <br />
 
+<details open>
+<summary>Tech stack</summary>
+
 <img src="https://api.iconify.design/simple-icons/typescript.svg?color=%238b949e" width="16" height="16" alt="" /> `TypeScript` · <img src="https://api.iconify.design/simple-icons/javascript.svg?color=%238b949e" width="16" height="16" alt="" /> `JavaScript` · <img src="https://api.iconify.design/simple-icons/react.svg?color=%238b949e" width="16" height="16" alt="" /> `React` · <img src="https://api.iconify.design/simple-icons/tailwindcss.svg?color=%238b949e" width="16" height="16" alt="" /> `TailwindCSS` · <img src="https://api.iconify.design/simple-icons/nodedotjs.svg?color=%238b949e" width="16" height="16" alt="" /> `Node.js` · <img src="https://api.iconify.design/simple-icons/express.svg?color=%238b949e" width="16" height="16" alt="" /> `Express.js` · <img src="https://api.iconify.design/simple-icons/mongodb.svg?color=%238b949e" width="16" height="16" alt="" /> `MongoDB` · <img src="https://api.iconify.design/simple-icons/postgresql.svg?color=%238b949e" width="16" height="16" alt="" /> `PostgreSQL`
 
 <img src="https://api.iconify.design/simple-icons/redis.svg?color=%238b949e" width="16" height="16" alt="" /> `Redis` · <img src="https://api.iconify.design/simple-icons/nginx.svg?color=%238b949e" width="16" height="16" alt="" /> `Nginx` · <img src="https://api.iconify.design/simple-icons/docker.svg?color=%238b949e" width="16" height="16" alt="" /> `Docker` · <img src="https://api.iconify.design/simple-icons/prometheus.svg?color=%238b949e" width="16" height="16" alt="" /> `Prometheus` · <img src="https://api.iconify.design/simple-icons/grafana.svg?color=%238b949e" width="16" height="16" alt="" /> `Grafana` · <img src="https://api.iconify.design/simple-icons/amazonwebservices.svg?color=%238b949e" width="16" height="16" alt="" /> `AWS` · <img src="https://api.iconify.design/simple-icons/githubactions.svg?color=%238b949e" width="16" height="16" alt="" /> `GitHub Actions` · <img src="https://api.iconify.design/simple-icons/linux.svg?color=%238b949e" width="16" height="16" alt="" /> `Linux`
+
+</details>
 
 <br />
 
